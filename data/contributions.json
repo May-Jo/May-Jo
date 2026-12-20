@@ -1,48 +1,13 @@
 {
   "username": "May-Jo",
-  "generated_at": "2026-12-19T07:52:32.856709+00:00",
+  "generated_at": "2026-12-20T08:07:55.608459+00:00",
   "fetch_succeeded": true,
   "error": null,
-  "total": 318,
-  "current_streak": 16,
+  "total": 319,
+  "current_streak": 17,
   "longest_streak": 107,
   "max_count": 8,
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-21",
       "count": 0,
@@ -1860,6 +1825,11 @@
     },
     {
       "date": "2026-12-19",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-20",
       "count": 0,
       "level": 0
     }
