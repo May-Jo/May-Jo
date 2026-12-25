@@ -1,10 +1,10 @@
 {
   "username": "May-Jo",
-  "generated_at": "2026-12-24T08:49:44.951570+00:00",
+  "generated_at": "2026-12-25T08:59:01.722067+00:00",
   "fetch_succeeded": true,
   "error": null,
-  "total": 327,
-  "current_streak": 21,
+  "total": 329,
+  "current_streak": 22,
   "longest_streak": 107,
   "max_count": 8,
   "days": [
@@ -1850,6 +1850,11 @@
     },
     {
       "date": "2026-12-24",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-25",
       "count": 0,
       "level": 0
     }
